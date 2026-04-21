@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input onkeyup="search()" id="inp">
+
+<ul id="list">
+<li>Ali</li>
+<li>Vali</li>
+<li>Sami</li>
+</ul>
+
+<script>
+function search(){
+    let val = inp.value.toLowerCase();
+    for(let li of list.children){
+        li.style.display = li.innerText.toLowerCase().includes(val) ? "" : "none";
+    }
+}
+</script>
+
+</body>
+</html>
